@@ -1,0 +1,10 @@
+# Veri seti klasörü (içindeki train, test ve val dahil tamamını hariç tutar)
+chest_xray/
+*.zip
+
+# Python ve Jupyter Notebook gereksiz dosyaları
+__pycache__/
+.ipynb_checkpoints/
+*.ipynb
+.env
+venv/
